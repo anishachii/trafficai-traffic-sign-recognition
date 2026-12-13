@@ -1,0 +1,18 @@
+dataset:
+  root: data/raw/GTSRB/GTSRB/Training
+  split: data/splits/gtsrb_split.json
+  image_size: 64
+
+training:
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.001
+  num_workers: 0
+  seed: 42
+
+model:
+  num_classes: 43
+
+mlflow:
+  experiment_name: TrafficAI_Training
+  tracking_uri: sqlite:///mlflow.db

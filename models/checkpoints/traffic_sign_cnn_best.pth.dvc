@@ -1,0 +1,5 @@
+outs:
+- md5: 1c9f2ed4cfe64f3a66c1d24cde8c6438
+  size: 421781
+  hash: md5
+  path: traffic_sign_cnn_best.pth
