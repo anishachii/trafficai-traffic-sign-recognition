@@ -1,4 +1,5 @@
 [core]
     remote = origin
 ['remote "origin"']
-    url = https://dagshub.com/anishachii/trafficai-traffic-sign-recognition.dvc
+    url = s3://dvc
+    endpointurl = https://dagshub.com/anishachii/trafficai-traffic-sign-recognition.s3

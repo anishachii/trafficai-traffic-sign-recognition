@@ -10,5 +10,6 @@ def test_gtsrb_dataset():
     image, label = dataset[0]
 
     assert image.mode == "RGB"
+    assert image.size == (224, 224)
     assert isinstance(label, int)
     assert 0 <= label <= 42

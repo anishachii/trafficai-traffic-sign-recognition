@@ -4,12 +4,15 @@ import csv
 
 from PIL import Image
 
+from src.preprocessing.image_preprocessing import preprocess_image
+
 
 class GTSRBDataset:
     """Read GTSRB images and their class labels."""
 
-    def __init__(self, root_dir):
+    def __init__(self, root_dir, image_size=224):
         self.root_dir = Path(root_dir)
+        self.image_size = image_size
         self.samples = []
 
         self._load_annotations()
@@ -38,6 +41,6 @@ class GTSRBDataset:
         image_path, label = self.samples[index]
 
         with Image.open(image_path) as image:
-            image = image.convert("RGB")
+            image = preprocess_image(image, self.image_size)
 
         return image, label

@@ -28,6 +28,9 @@ __pycache__/
 data/raw/GTSRB/GTSRB/Training/
 data/processed/
 
+# Downloaded dataset archives
+data/raw/GTSRB/*.zip
+
 # =========================
 # Model artifacts
 # =========================
