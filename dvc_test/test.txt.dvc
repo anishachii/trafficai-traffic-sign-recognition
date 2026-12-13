@@ -1,0 +1,5 @@
+outs:
+- md5: f416f897c9cf8e2d774ed600458ab387
+  size: 48
+  hash: md5
+  path: test.txt
