@@ -1,0 +1,6 @@
+outs:
+- md5: 5b9a9c700606ffc508b966026f900bc9.dir
+  size: 250570704
+  nfiles: 26684
+  hash: md5
+  path: Training

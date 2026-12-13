@@ -1,34 +1,63 @@
 
+# =========================
 # Python virtual environments
+# =========================
 venv/
 env/
 .venv/
 trafficai_env/
 
+# =========================
 # Python cache
+# =========================
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# =========================
 # Jupyter
+# =========================
 .ipynb_checkpoints/
 
-# Dataset files (managed by DVC later)
-data/raw/
+# =========================
+# Dataset files (managed by DVC)
+# Ignore actual data, but keep DVC metadata trackable
+# =========================
+data/raw/GTSRB/GTSRB/Training/
 data/processed/
 
+# =========================
 # Model artifacts
+# =========================
 *.pth
 *.pt
 *.onnx
+*.ckpt
 
+# =========================
 # Environment variables and secrets
+# =========================
 .env
+.env.*
+!.env.example
 
+# =========================
 # IDE
+# =========================
 .vscode/
 .idea/
 
+# =========================
 # OS
+# =========================
 .DS_Store
 Thumbs.db
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+tmp/
+temp/
