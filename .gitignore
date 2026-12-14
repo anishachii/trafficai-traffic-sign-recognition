@@ -64,3 +64,11 @@ Thumbs.db
 *.log
 tmp/
 temp/
+
+# MLflow local database
+mlflow.db
+
+# Frontend generated files
+node_modules/
+dist/
+.vite/
