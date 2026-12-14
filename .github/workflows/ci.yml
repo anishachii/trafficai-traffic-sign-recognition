@@ -3,7 +3,7 @@ name: TrafficAI CI
 
 on:
   push:
-    branches: [main, dev]
+    branches: [main, dev, test/dagshub-dvc]
   pull_request:
     branches: [main, dev]
 
