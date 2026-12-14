@@ -12,6 +12,10 @@ jobs:
     name: Backend Tests
     runs-on: ubuntu-latest
 
+    env:
+      AWS_ACCESS_KEY_ID: ${{ ANISHACHII }}
+      AWS_SECRET_ACCESS_KEY: ${{ 835f615e81ca0e0fb66af019a90b70c8ef19fbf6 }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,6 +30,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install -r backend/requirements.txt
+          pip install "dvc[s3]"
+
+      - name: Download dataset from DagsHub
+        run: dvc pull
 
       - name: Run tests
         run: python -m pytest tests/ -v
