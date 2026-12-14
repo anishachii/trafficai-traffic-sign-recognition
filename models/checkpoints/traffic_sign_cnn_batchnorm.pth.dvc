@@ -1,0 +1,5 @@
+outs:
+- md5: 610f195371b6a9ab50ea977a7f843da2
+  size: 1259509
+  hash: md5
+  path: traffic_sign_cnn_batchnorm.pth
